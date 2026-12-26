@@ -1,0 +1,40 @@
+/* Vestuario: solo se carga cuando hay una pieza activa. Todo es adorno encima de la pagina:
+   nada empuja el contenido, nada recibe clics, nada tapa el texto. */
+
+/* --- logo: capas en las coordenadas del propio logo --- */
+.v-percha{position:relative;flex:none;overflow:visible!important}  /* flex:none: en el pie de un celular la web aplastaba el logo y el accesorio se corria */
+.v-percha>:not(.v-capa){position:relative}
+.v-capa{position:absolute!important;inset:0;width:100%!important;height:100%!important;max-width:none;overflow:visible!important;pointer-events:none}
+[data-vestuario="luna"] .v-capa{color:#F6F2EA}
+[data-vestuario="sol"] .v-capa{color:#F7F3EC}
+[data-vestuario="sol"] .nav.light .v-capa{color:#2B2B2B}
+/* el estreno: una sola vez por visita, el accesorio se acomoda sobre el logo */
+.v-percha>.v-capa{animation:none}
+.v-percha>.v-capa.v-estrena{animation:v-estrena .8s cubic-bezier(.16,1,.3,1) both}
+.v-percha>.v-atras.v-estrena{animation-name:v-aparece}
+@keyframes v-estrena{0%{opacity:0;transform:translateY(-34%) rotate(-7deg)}60%{opacity:1;transform:translateY(3%) rotate(1.5deg)}100%{opacity:1;transform:none}}
+@keyframes v-aparece{from{opacity:0}to{opacity:1}}
+
+/* --- cenefa: cuelga del borde superior de la portada y se va con el primer scroll --- */
+.v-cenefa{position:absolute;top:0;left:0;right:0;height:max(120px,8.3334vw);z-index:3;overflow:hidden;pointer-events:none;animation:v-aparece .9s ease both}
+.v-saludo~.v-cenefa{--v-desde:calc(var(--gutter,22px) + var(--v-etiqueta,0px));-webkit-mask-image:linear-gradient(to right,transparent var(--v-desde),#000 calc(var(--v-desde) + 28px));mask-image:linear-gradient(to right,transparent var(--v-desde),#000 calc(var(--v-desde) + 28px))}
+.v-cenefa.v-sin-lugar{display:none}  /* celular angosto con saludo largo: mejor sin cordel que con un objeto a medio borrar */
+[data-vestuario="luna"] .v-cenefa{top:8px}  /* la barra de la luna llega a 72 px: asi se ven los nudos de la cuerda */
+.v-cenefa svg{display:block;width:100%;height:100%;max-width:none}
+
+/* --- saludo: etiqueta colgada bajo el logo --- */
+.v-saludo{position:absolute;z-index:4;margin:0;top:76px;left:var(--gutter,22px);max-width:calc(100% - 2*var(--gutter,22px));padding:8px 12px 8px 26px;font-size:13px;font-weight:700;line-height:1.25;letter-spacing:.01em;animation:v-aparece .9s ease .15s both}
+.v-saludo::before{content:"";position:absolute;left:11px;top:50%;width:6px;height:6px;margin-top:-3px}
+[data-vestuario="luna"] .v-saludo{background:#F2A93B;color:#14181C;border-radius:999px;padding-right:16px}
+[data-vestuario="luna"] .v-saludo::before{background:#0F2A44;border-radius:50%}
+[data-vestuario="sol"] .v-saludo{background:#F7F3EC;color:#2B2B2B}
+[data-vestuario="sol"] .v-saludo::before{background:#C9663F}
+
+/* --- pie: la escena --- */
+.v-pie{height:clamp(120px,14vw,200px);overflow:hidden;pointer-events:none;line-height:0}
+.v-pie svg{display:block;width:100%;height:100%;max-width:none}
+[data-vestuario="sol"] .v-pie{margin-top:28px}
+[data-vestuario="luna"] .pie>.v-pie{max-width:none;margin:-56px calc(-1*var(--gutter,22px)) 36px}
+
+@media (prefers-reduced-motion:reduce){.v-percha>.v-capa.v-estrena,.v-cenefa,.v-saludo,.v-capa *,.v-cenefa *,.v-pie *{animation:none!important}}
+@media print{.v-capa,.v-cenefa,.v-saludo,.v-pie{display:none!important}}
