@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "encendido": true,
+  "piezas": [
+    {
+      "id": "navidad",
+      "nombre": "Navidad",
+      "tono": "fiesta",
+      "ancla": {
+        "fija": "12-25"
+      },
+      "antes": 16,
+      "despues": 4,
+      "aprobada": "26/12/2026",
+      "luna": {
+        "partes": [
+          "logo",
+          "cenefa",
+          "pie"
+        ],
+        "saludo": "Feliz Navidad, Jicamarca"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMin slice">
+<style>@keyframes navidad-luz{50%{opacity:0.4}}.navidad-l{animation:navidad-luz 1.5s ease-in-out 3}.navidad-l2{animation-delay:.45s}</style>
+<path fill="none" stroke="rgba(246,242,234,.55)" stroke-width="2" d="M-60 66Q95 106.3 250 66M250 66Q405 106.3 560 66M560 66Q720 107.6 880 66M880 66Q1035 106.3 1190 66M1190 66Q1345 106.3 1500 66"/>
+<path class="navidad-l" fill="#F2A93B" d="M-18.2 75.9h5v5a7 7 0 1 1 -5 0zM291.8 75.9h5v5a7 7 0 1 1 -5 0zM603.2 76.2h5v5a7 7 0 1 1 -5 0zM921.8 75.9h5v5a7 7 0 1 1 -5 0zM1231.8 75.9h5v5a7 7 0 1 1 -5 0z"/>
+<path class="navidad-l navidad-l2" fill="#F6F2EA" d="M26.1 82.4h5v5a7 7 0 1 1 -5 0zM336.1 82.4h5v5a7 7 0 1 1 -5 0zM648.9 83h5v5a7 7 0 1 1 -5 0zM966.1 82.4h5v5a7 7 0 1 1 -5 0zM1276.1 82.4h5v5a7 7 0 1 1 -5 0z"/>
+<path class="navidad-l" fill="#D8402F" d="M70.4 85.7h5v5a7 7 0 1 1 -5 0zM380.4 85.7h5v5a7 7 0 1 1 -5 0zM694.6 86.4h5v5a7 7 0 1 1 -5 0zM1010.4 85.7h5v5a7 7 0 1 1 -5 0zM1320.4 85.7h5v5a7 7 0 1 1 -5 0z"/>
+<path class="navidad-l navidad-l2" fill="#F2A93B" d="M114.6 85.7h5v5a7 7 0 1 1 -5 0zM424.6 85.7h5v5a7 7 0 1 1 -5 0zM740.4 86.4h5v5a7 7 0 1 1 -5 0zM1054.6 85.7h5v5a7 7 0 1 1 -5 0zM1364.6 85.7h5v5a7 7 0 1 1 -5 0z"/>
+<path class="navidad-l" fill="#F6F2EA" d="M158.9 82.4h5v5a7 7 0 1 1 -5 0zM468.9 82.4h5v5a7 7 0 1 1 -5 0zM786.1 83h5v5a7 7 0 1 1 -5 0zM1098.9 82.4h5v5a7 7 0 1 1 -5 0zM1408.9 82.4h5v5a7 7 0 1 1 -5 0z"/>
+<path class="navidad-l navidad-l2" fill="#D8402F" d="M203.2 75.9h5v5a7 7 0 1 1 -5 0zM513.2 75.9h5v5a7 7 0 1 1 -5 0zM831.8 76.2h5v5a7 7 0 1 1 -5 0zM1143.2 75.9h5v5a7 7 0 1 1 -5 0zM1453.2 75.9h5v5a7 7 0 1 1 -5 0z"/>
+</svg>
