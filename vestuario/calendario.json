@@ -20,6 +20,44 @@
         ],
         "saludo": "Feliz Navidad, Jicamarca"
       }
+    },
+    {
+      "id": "ano-nuevo",
+      "nombre": "Año Nuevo",
+      "tono": "fiesta",
+      "ancla": {
+        "fija": "01-01"
+      },
+      "antes": 2,
+      "despues": 1,
+      "aprobada": "26/12/2026",
+      "luna": {
+        "partes": [
+          "logo",
+          "cenefa",
+          "pie"
+        ],
+        "saludo": "Que el año te crezca, vecino"
+      }
+    },
+    {
+      "id": "reyes",
+      "nombre": "Bajada de Reyes",
+      "tono": "calidez",
+      "ancla": {
+        "fija": "01-06"
+      },
+      "antes": 3,
+      "despues": 0,
+      "aprobada": "26/12/2026",
+      "luna": {
+        "partes": [
+          "logo",
+          "cenefa",
+          "pie"
+        ],
+        "saludo": "Buena bajada de Reyes, Jicamarca"
+      }
     }
   ]
 }

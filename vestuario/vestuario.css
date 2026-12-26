@@ -31,7 +31,7 @@
 [data-vestuario="sol"] .v-saludo::before{background:#C9663F}
 
 /* --- pie: la escena --- */
-.v-pie{height:clamp(120px,14vw,200px);overflow:hidden;pointer-events:none;line-height:0}
+.v-pie{height:max(120px,13.889vw);overflow:hidden;pointer-events:none;line-height:0}
 .v-pie svg{display:block;width:100%;height:100%;max-width:none}
 [data-vestuario="sol"] .v-pie{margin-top:28px}
 [data-vestuario="luna"] .pie>.v-pie{max-width:none;margin:-56px calc(-1*var(--gutter,22px)) 36px}

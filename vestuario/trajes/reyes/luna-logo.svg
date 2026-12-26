@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -196 300 326" data-icono="-108 -106 214 214">
+<style>@keyframes reyes-baja{0%{transform:rotate(80deg);animation-timing-function:cubic-bezier(.55,0,.35,1)}55%{transform:rotate(10deg);animation-timing-function:ease-in-out}80%{transform:rotate(26deg);animation-timing-function:ease-in-out}100%{transform:rotate(22deg)}}.reyes-baja{animation:reyes-baja 1.8s .5s both}</style>
+<g data-capa="delante">
+<g transform="translate(24 -24)"><g class="reyes-baja" transform="rotate(22)">
+<path fill="#F6F2EA" d="M-46.7 75.8Q-50 73.6 -50.5 69.6L-58 6L-28.7 32.6Q-25 36 -22.7 31.6L0 -12L22.7 31.6Q25 36 28.7 32.6L58 6L50.5 69.6Q50 73.6 46.7 75.8A89 89 0 0 1 -46.7 75.8Z"/>
+<path fill="#D8402F" d="M-54.2 37.6A66 66 0 0 0 54.2 37.6L51.8 58.3A78 78 0 0 1 -51.8 58.3ZM-68.5 6.6a10.5 10.5 0 1 0 21 0a10.5 10.5 0 1 0 -21 0zM-10.5 -11.4a10.5 10.5 0 1 0 21 0a10.5 10.5 0 1 0 -21 0zM47.5 6.6a10.5 10.5 0 1 0 21 0a10.5 10.5 0 1 0 -21 0z"/>
+</g></g>
+</g>
+</svg>
